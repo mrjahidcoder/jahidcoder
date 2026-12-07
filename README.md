@@ -156,56 +156,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=mj8bAWEsiHc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=7svh5crgoIQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=mj8bAWEsiHc&title=Why+one+AI+investor+fears+human+extinction+%27within+years%27+%7C+BBC+News&lang=en&timestamp=1796495094&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=700">
-          <img src="https://ytcards.demolab.com/?id=mj8bAWEsiHc&title=Why+one+AI+investor+fears+human+extinction+%27within+years%27+%7C+BBC+News&lang=en&timestamp=1796495094&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=700" alt="Why one AI investor fears human extinction 'within years' | BBC News" title="Why one AI investor fears human extinction 'within years' | BBC News">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=7svh5crgoIQ&title=%E2%80%9CWe+Might+See+Smoke%2C+but+We+Don%E2%80%99t+See+Fire%E2%80%9D%3A+Erik+Cason+on+AI+and+Bitcoin%E2%80%99s+Cryptography&lang=en&timestamp=1796572437&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2469">
+          <img src="https://ytcards.demolab.com/?id=7svh5crgoIQ&title=%E2%80%9CWe+Might+See+Smoke%2C+but+We+Don%E2%80%99t+See+Fire%E2%80%9D%3A+Erik+Cason+on+AI+and+Bitcoin%E2%80%99s+Cryptography&lang=en&timestamp=1796572437&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2469" alt="“We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography" title="“We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=TLtVoMH6ZIY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=TmtNq5pELvk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=TLtVoMH6ZIY&title=MI6+chief+warns+of+%E2%80%98potentially+catastrophic%E2%80%99+impact+of+AI&lang=en&timestamp=1796491494&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=862">
-          <img src="https://ytcards.demolab.com/?id=TLtVoMH6ZIY&title=MI6+chief+warns+of+%E2%80%98potentially+catastrophic%E2%80%99+impact+of+AI&lang=en&timestamp=1796491494&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=862" alt="MI6 chief warns of ‘potentially catastrophic’ impact of AI" title="MI6 chief warns of ‘potentially catastrophic’ impact of AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=TmtNq5pELvk&title=What+Is+Semantic+Routing%3F+Smarter+Model+Selection+for+AI+Agents&lang=en&timestamp=1796561637&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=444">
+          <img src="https://ytcards.demolab.com/?id=TmtNq5pELvk&title=What+Is+Semantic+Routing%3F+Smarter+Model+Selection+for+AI+Agents&lang=en&timestamp=1796561637&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=444" alt="What Is Semantic Routing? Smarter Model Selection for AI Agents" title="What Is Semantic Routing? Smarter Model Selection for AI Agents">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=9CX6Sx_Z3ow" target="_blank">
+      <a href="https://www.youtube.com/watch?v=SrZhxPL-gHM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9CX6Sx_Z3ow&title=Adam+Savage+Tried+Using+AI+in+His+Art.+Here+Are+His+Thoughts&lang=en&timestamp=1796484294&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=666">
-          <img src="https://ytcards.demolab.com/?id=9CX6Sx_Z3ow&title=Adam+Savage+Tried+Using+AI+in+His+Art.+Here+Are+His+Thoughts&lang=en&timestamp=1796484294&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=666" alt="Adam Savage Tried Using AI in His Art. Here Are His Thoughts" title="Adam Savage Tried Using AI in His Art. Here Are His Thoughts">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=SrZhxPL-gHM&title=AI+Agents%3A+The+Future+of+Artificial+Intelligence+%7C+John+Godel&lang=en&timestamp=1796622837&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1347">
+          <img src="https://ytcards.demolab.com/?id=SrZhxPL-gHM&title=AI+Agents%3A+The+Future+of+Artificial+Intelligence+%7C+John+Godel&lang=en&timestamp=1796622837&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1347" alt="AI Agents: The Future of Artificial Intelligence | John Godel" title="AI Agents: The Future of Artificial Intelligence | John Godel">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=wJa206qzuv0" target="_blank">
+      <a href="https://www.youtube.com/watch?v=jgS15Lx0aeM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wJa206qzuv0&title=Why+MI6+chief+says+AI+poses+%E2%80%98great+peril%E2%80%99+to+UK&lang=en&timestamp=1796505894&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=407">
-          <img src="https://ytcards.demolab.com/?id=wJa206qzuv0&title=Why+MI6+chief+says+AI+poses+%E2%80%98great+peril%E2%80%99+to+UK&lang=en&timestamp=1796505894&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=407" alt="Why MI6 chief says AI poses ‘great peril’ to UK" title="Why MI6 chief says AI poses ‘great peril’ to UK">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=jgS15Lx0aeM&title=Can+This+AI+Dating+App+Bring+Romance+Back+to+Real+Life%3F+%7C+Shark+Tank+US+%7C+Shark+Tank+Global&lang=en&timestamp=1796579637&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=588">
+          <img src="https://ytcards.demolab.com/?id=jgS15Lx0aeM&title=Can+This+AI+Dating+App+Bring+Romance+Back+to+Real+Life%3F+%7C+Shark+Tank+US+%7C+Shark+Tank+Global&lang=en&timestamp=1796579637&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=588" alt="Can This AI Dating App Bring Romance Back to Real Life? | Shark Tank US | Shark Tank Global" title="Can This AI Dating App Bring Romance Back to Real Life? | Shark Tank US | Shark Tank Global">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=NGz0narObNw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=03PcE1IwK9w" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NGz0narObNw&title=If+an+AI+hack+targets+your+bank+account%2C+will+CDIC+or+insurance+protect+you%3F&lang=en&timestamp=1796484294&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=138">
-          <img src="https://ytcards.demolab.com/?id=NGz0narObNw&title=If+an+AI+hack+targets+your+bank+account%2C+will+CDIC+or+insurance+protect+you%3F&lang=en&timestamp=1796484294&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=138" alt="If an AI hack targets your bank account, will CDIC or insurance protect you?" title="If an AI hack targets your bank account, will CDIC or insurance protect you?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=03PcE1IwK9w&title=They%27re+Sacrificing+Everything+for+the+AI+Bubble&lang=en&timestamp=1796576037&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=856">
+          <img src="https://ytcards.demolab.com/?id=03PcE1IwK9w&title=They%27re+Sacrificing+Everything+for+the+AI+Bubble&lang=en&timestamp=1796576037&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=856" alt="They're Sacrificing Everything for the AI Bubble" title="They're Sacrificing Everything for the AI Bubble">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ADOx7DgaeQM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=yfe68C-iZpc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ADOx7DgaeQM&title=The+NSA+%26+FBI+Just+Issued+More+Warnings+About+AI+%26+Encryption%E2%80%A6&lang=en&timestamp=1796513094&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=690">
-          <img src="https://ytcards.demolab.com/?id=ADOx7DgaeQM&title=The+NSA+%26+FBI+Just+Issued+More+Warnings+About+AI+%26+Encryption%E2%80%A6&lang=en&timestamp=1796513094&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=690" alt="The NSA & FBI Just Issued More Warnings About AI & Encryption…" title="The NSA & FBI Just Issued More Warnings About AI & Encryption…">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=yfe68C-iZpc&title=AI+in+Your+Future%3A+Will+AI+Change+Your+Career%3F+%7C+Emma+AI&lang=en&timestamp=1796583237&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1162">
+          <img src="https://ytcards.demolab.com/?id=yfe68C-iZpc&title=AI+in+Your+Future%3A+Will+AI+Change+Your+Career%3F+%7C+Emma+AI&lang=en&timestamp=1796583237&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1162" alt="AI in Your Future: Will AI Change Your Career? | Emma AI" title="AI in Your Future: Will AI Change Your Career? | Emma AI">
         </picture>
       </a>
     </td>
