@@ -157,56 +157,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=7svh5crgoIQ" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Vt_CZ2Qus9I" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=7svh5crgoIQ&title=%E2%80%9CWe+Might+See+Smoke%2C+but+We+Don%E2%80%99t+See+Fire%E2%80%9D%3A+Erik+Cason+on+AI+and+Bitcoin%E2%80%99s+Cryptography&lang=en&timestamp=1796572437&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2469">
-          <img src="https://ytcards.demolab.com/?id=7svh5crgoIQ&title=%E2%80%9CWe+Might+See+Smoke%2C+but+We+Don%E2%80%99t+See+Fire%E2%80%9D%3A+Erik+Cason+on+AI+and+Bitcoin%E2%80%99s+Cryptography&lang=en&timestamp=1796572437&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2469" alt="“We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography" title="“We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Vt_CZ2Qus9I&title=AI+agents+communicating+in+a+language+we+don%E2%80%99t+understand%3A+Microsoft&lang=en&timestamp=1796789701&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=537">
+          <img src="https://ytcards.demolab.com/?id=Vt_CZ2Qus9I&title=AI+agents+communicating+in+a+language+we+don%E2%80%99t+understand%3A+Microsoft&lang=en&timestamp=1796789701&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=537" alt="AI agents communicating in a language we don’t understand: Microsoft" title="AI agents communicating in a language we don’t understand: Microsoft">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=TmtNq5pELvk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=KQTZVuQZ-fU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=TmtNq5pELvk&title=What+Is+Semantic+Routing%3F+Smarter+Model+Selection+for+AI+Agents&lang=en&timestamp=1796561637&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=444">
-          <img src="https://ytcards.demolab.com/?id=TmtNq5pELvk&title=What+Is+Semantic+Routing%3F+Smarter+Model+Selection+for+AI+Agents&lang=en&timestamp=1796561637&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=444" alt="What Is Semantic Routing? Smarter Model Selection for AI Agents" title="What Is Semantic Routing? Smarter Model Selection for AI Agents">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=KQTZVuQZ-fU&title=Microsoft+president%27s+AI+warning+%26+other+top+stories+%7C+Dec.+8&lang=en&timestamp=1796753701&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1481">
+          <img src="https://ytcards.demolab.com/?id=KQTZVuQZ-fU&title=Microsoft+president%27s+AI+warning+%26+other+top+stories+%7C+Dec.+8&lang=en&timestamp=1796753701&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1481" alt="Microsoft president's AI warning & other top stories | Dec. 8" title="Microsoft president's AI warning & other top stories | Dec. 8">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=SrZhxPL-gHM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=ReNp2URKqX8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=SrZhxPL-gHM&title=AI+Agents%3A+The+Future+of+Artificial+Intelligence+%7C+John+Godel&lang=en&timestamp=1796622837&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1347">
-          <img src="https://ytcards.demolab.com/?id=SrZhxPL-gHM&title=AI+Agents%3A+The+Future+of+Artificial+Intelligence+%7C+John+Godel&lang=en&timestamp=1796622837&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1347" alt="AI Agents: The Future of Artificial Intelligence | John Godel" title="AI Agents: The Future of Artificial Intelligence | John Godel">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ReNp2URKqX8&title=Microsoft+warns+against+AI&lang=en&timestamp=1796768101&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=26">
+          <img src="https://ytcards.demolab.com/?id=ReNp2URKqX8&title=Microsoft+warns+against+AI&lang=en&timestamp=1796768101&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=26" alt="Microsoft warns against AI" title="Microsoft warns against AI">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=jgS15Lx0aeM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=OG4FpPTiM2w" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=jgS15Lx0aeM&title=Can+This+AI+Dating+App+Bring+Romance+Back+to+Real+Life%3F+%7C+Shark+Tank+US+%7C+Shark+Tank+Global&lang=en&timestamp=1796579637&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=588">
-          <img src="https://ytcards.demolab.com/?id=jgS15Lx0aeM&title=Can+This+AI+Dating+App+Bring+Romance+Back+to+Real+Life%3F+%7C+Shark+Tank+US+%7C+Shark+Tank+Global&lang=en&timestamp=1796579637&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=588" alt="Can This AI Dating App Bring Romance Back to Real Life? | Shark Tank US | Shark Tank Global" title="Can This AI Dating App Bring Romance Back to Real Life? | Shark Tank US | Shark Tank Global">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=OG4FpPTiM2w&title=Trump+PANICS+As+Dem+AGs+UNLEASH+BILLION-DOLLAR+Lawsuits+Against+AI+Giants%21%21&lang=en&timestamp=1796757301&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1365">
+          <img src="https://ytcards.demolab.com/?id=OG4FpPTiM2w&title=Trump+PANICS+As+Dem+AGs+UNLEASH+BILLION-DOLLAR+Lawsuits+Against+AI+Giants%21%21&lang=en&timestamp=1796757301&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1365" alt="Trump PANICS As Dem AGs UNLEASH BILLION-DOLLAR Lawsuits Against AI Giants!!" title="Trump PANICS As Dem AGs UNLEASH BILLION-DOLLAR Lawsuits Against AI Giants!!">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=03PcE1IwK9w" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Afjg2MpTJ8Q" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=03PcE1IwK9w&title=They%27re+Sacrificing+Everything+for+the+AI+Bubble&lang=en&timestamp=1796576037&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=856">
-          <img src="https://ytcards.demolab.com/?id=03PcE1IwK9w&title=They%27re+Sacrificing+Everything+for+the+AI+Bubble&lang=en&timestamp=1796576037&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=856" alt="They're Sacrificing Everything for the AI Bubble" title="They're Sacrificing Everything for the AI Bubble">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Afjg2MpTJ8Q&title=I+Interviewed+Nora%2C+the+AI%2C+And+She+Said+This+Is+The+Best+Country+To+Move+To+And+Why%21&lang=en&timestamp=1796757301&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=707">
+          <img src="https://ytcards.demolab.com/?id=Afjg2MpTJ8Q&title=I+Interviewed+Nora%2C+the+AI%2C+And+She+Said+This+Is+The+Best+Country+To+Move+To+And+Why%21&lang=en&timestamp=1796757301&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=707" alt="I Interviewed Nora, the AI, And She Said This Is The Best Country To Move To And Why!" title="I Interviewed Nora, the AI, And She Said This Is The Best Country To Move To And Why!">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=yfe68C-iZpc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=pdbxLzFxuTQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=yfe68C-iZpc&title=AI+in+Your+Future%3A+Will+AI+Change+Your+Career%3F+%7C+Emma+AI&lang=en&timestamp=1796583237&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1162">
-          <img src="https://ytcards.demolab.com/?id=yfe68C-iZpc&title=AI+in+Your+Future%3A+Will+AI+Change+Your+Career%3F+%7C+Emma+AI&lang=en&timestamp=1796583237&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1162" alt="AI in Your Future: Will AI Change Your Career? | Emma AI" title="AI in Your Future: Will AI Change Your Career? | Emma AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=pdbxLzFxuTQ&title=This+Woman+Has+an+A.I.+Husband+%26+It%27s+Unhinged&lang=en&timestamp=1796757301&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3134">
+          <img src="https://ytcards.demolab.com/?id=pdbxLzFxuTQ&title=This+Woman+Has+an+A.I.+Husband+%26+It%27s+Unhinged&lang=en&timestamp=1796757301&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3134" alt="This Woman Has an A.I. Husband & It's Unhinged" title="This Woman Has an A.I. Husband & It's Unhinged">
         </picture>
       </a>
     </td>
