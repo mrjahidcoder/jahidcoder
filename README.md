@@ -158,56 +158,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Vt_CZ2Qus9I" target="_blank">
+      <a href="https://www.youtube.com/watch?v=wl_-wewaGxs" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Vt_CZ2Qus9I&title=AI+agents+communicating+in+a+language+we+don%E2%80%99t+understand%3A+Microsoft&lang=en&timestamp=1796789701&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=537">
-          <img src="https://ytcards.demolab.com/?id=Vt_CZ2Qus9I&title=AI+agents+communicating+in+a+language+we+don%E2%80%99t+understand%3A+Microsoft&lang=en&timestamp=1796789701&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=537" alt="AI agents communicating in a language we don’t understand: Microsoft" title="AI agents communicating in a language we don’t understand: Microsoft">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wl_-wewaGxs&title=AI+Takeover+-+First+24+Hours+to+Year+1%2C000&lang=en&timestamp=1796929568&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=10886">
+          <img src="https://ytcards.demolab.com/?id=wl_-wewaGxs&title=AI+Takeover+-+First+24+Hours+to+Year+1%2C000&lang=en&timestamp=1796929568&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=10886" alt="AI Takeover - First 24 Hours to Year 1,000" title="AI Takeover - First 24 Hours to Year 1,000">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=KQTZVuQZ-fU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=i_-fIUhi5As" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=KQTZVuQZ-fU&title=Microsoft+president%27s+AI+warning+%26+other+top+stories+%7C+Dec.+8&lang=en&timestamp=1796753701&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1481">
-          <img src="https://ytcards.demolab.com/?id=KQTZVuQZ-fU&title=Microsoft+president%27s+AI+warning+%26+other+top+stories+%7C+Dec.+8&lang=en&timestamp=1796753701&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1481" alt="Microsoft president's AI warning & other top stories | Dec. 8" title="Microsoft president's AI warning & other top stories | Dec. 8">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=i_-fIUhi5As&title=Microsoft+Just+Revealed+What+AI+Is+Doing+Behind+Closed+Doors%E2%80%A6&lang=en&timestamp=1796915168&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=810">
+          <img src="https://ytcards.demolab.com/?id=i_-fIUhi5As&title=Microsoft+Just+Revealed+What+AI+Is+Doing+Behind+Closed+Doors%E2%80%A6&lang=en&timestamp=1796915168&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=810" alt="Microsoft Just Revealed What AI Is Doing Behind Closed Doors…" title="Microsoft Just Revealed What AI Is Doing Behind Closed Doors…">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ReNp2URKqX8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=XraiWPIUgxQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ReNp2URKqX8&title=Microsoft+warns+against+AI&lang=en&timestamp=1796768101&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=26">
-          <img src="https://ytcards.demolab.com/?id=ReNp2URKqX8&title=Microsoft+warns+against+AI&lang=en&timestamp=1796768101&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=26" alt="Microsoft warns against AI" title="Microsoft warns against AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=XraiWPIUgxQ&title=Let%27s+talk+about+AI+hype%2C+the+NSA+warning%2C+and+timelines....&lang=en&timestamp=1796936768&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=378">
+          <img src="https://ytcards.demolab.com/?id=XraiWPIUgxQ&title=Let%27s+talk+about+AI+hype%2C+the+NSA+warning%2C+and+timelines....&lang=en&timestamp=1796936768&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=378" alt="Let's talk about AI hype, the NSA warning, and timelines...." title="Let's talk about AI hype, the NSA warning, and timelines....">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=OG4FpPTiM2w" target="_blank">
+      <a href="https://www.youtube.com/watch?v=R9uABTqAKAE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=OG4FpPTiM2w&title=Trump+PANICS+As+Dem+AGs+UNLEASH+BILLION-DOLLAR+Lawsuits+Against+AI+Giants%21%21&lang=en&timestamp=1796757301&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1365">
-          <img src="https://ytcards.demolab.com/?id=OG4FpPTiM2w&title=Trump+PANICS+As+Dem+AGs+UNLEASH+BILLION-DOLLAR+Lawsuits+Against+AI+Giants%21%21&lang=en&timestamp=1796757301&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1365" alt="Trump PANICS As Dem AGs UNLEASH BILLION-DOLLAR Lawsuits Against AI Giants!!" title="Trump PANICS As Dem AGs UNLEASH BILLION-DOLLAR Lawsuits Against AI Giants!!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=R9uABTqAKAE&title=Agents+of+Change%3A+The+Current+State+of+Artificial+Intelligence+Policy&lang=en&timestamp=1796922368&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7331">
+          <img src="https://ytcards.demolab.com/?id=R9uABTqAKAE&title=Agents+of+Change%3A+The+Current+State+of+Artificial+Intelligence+Policy&lang=en&timestamp=1796922368&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7331" alt="Agents of Change: The Current State of Artificial Intelligence Policy" title="Agents of Change: The Current State of Artificial Intelligence Policy">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Afjg2MpTJ8Q" target="_blank">
+      <a href="https://www.youtube.com/watch?v=p1o-Hw-7lfU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Afjg2MpTJ8Q&title=I+Interviewed+Nora%2C+the+AI%2C+And+She+Said+This+Is+The+Best+Country+To+Move+To+And+Why%21&lang=en&timestamp=1796757301&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=707">
-          <img src="https://ytcards.demolab.com/?id=Afjg2MpTJ8Q&title=I+Interviewed+Nora%2C+the+AI%2C+And+She+Said+This+Is+The+Best+Country+To+Move+To+And+Why%21&lang=en&timestamp=1796757301&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=707" alt="I Interviewed Nora, the AI, And She Said This Is The Best Country To Move To And Why!" title="I Interviewed Nora, the AI, And She Said This Is The Best Country To Move To And Why!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=p1o-Hw-7lfU&title=The+Unsettling+Future+of+Artificial+Intelligence+with+Futurist+Max+King&lang=en&timestamp=1796936768&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3445">
+          <img src="https://ytcards.demolab.com/?id=p1o-Hw-7lfU&title=The+Unsettling+Future+of+Artificial+Intelligence+with+Futurist+Max+King&lang=en&timestamp=1796936768&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3445" alt="The Unsettling Future of Artificial Intelligence with Futurist Max King" title="The Unsettling Future of Artificial Intelligence with Futurist Max King">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=pdbxLzFxuTQ" target="_blank">
+      <a href="https://www.youtube.com/watch?v=GlfvwZXR-jw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=pdbxLzFxuTQ&title=This+Woman+Has+an+A.I.+Husband+%26+It%27s+Unhinged&lang=en&timestamp=1796757301&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3134">
-          <img src="https://ytcards.demolab.com/?id=pdbxLzFxuTQ&title=This+Woman+Has+an+A.I.+Husband+%26+It%27s+Unhinged&lang=en&timestamp=1796757301&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3134" alt="This Woman Has an A.I. Husband & It's Unhinged" title="This Woman Has an A.I. Husband & It's Unhinged">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=GlfvwZXR-jw&title=Will+AI+Destroy+Humanity%2C+or+Do+We+Still+Have+Time%3F+%7C+Dr+Nasir+Baig&lang=en&timestamp=1796911568&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1806">
+          <img src="https://ytcards.demolab.com/?id=GlfvwZXR-jw&title=Will+AI+Destroy+Humanity%2C+or+Do+We+Still+Have+Time%3F+%7C+Dr+Nasir+Baig&lang=en&timestamp=1796911568&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1806" alt="Will AI Destroy Humanity, or Do We Still Have Time? | Dr Nasir Baig" title="Will AI Destroy Humanity, or Do We Still Have Time? | Dr Nasir Baig">
         </picture>
       </a>
     </td>
