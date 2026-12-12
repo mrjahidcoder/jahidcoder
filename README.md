@@ -159,56 +159,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=wl_-wewaGxs" target="_blank">
+      <a href="https://www.youtube.com/watch?v=7AxuYftaTL4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wl_-wewaGxs&title=AI+Takeover+-+First+24+Hours+to+Year+1%2C000&lang=en&timestamp=1796929568&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=10886">
-          <img src="https://ytcards.demolab.com/?id=wl_-wewaGxs&title=AI+Takeover+-+First+24+Hours+to+Year+1%2C000&lang=en&timestamp=1796929568&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=10886" alt="AI Takeover - First 24 Hours to Year 1,000" title="AI Takeover - First 24 Hours to Year 1,000">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=7AxuYftaTL4&title=Claude+Model+8%3F+GPT-6.3+Astra%2C+RSI%2C+AI+Misalignment+%26+More+%7C+This+Week+in+AI+LIVE&lang=en&timestamp=1797030066&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=8764">
+          <img src="https://ytcards.demolab.com/?id=7AxuYftaTL4&title=Claude+Model+8%3F+GPT-6.3+Astra%2C+RSI%2C+AI+Misalignment+%26+More+%7C+This+Week+in+AI+LIVE&lang=en&timestamp=1797030066&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=8764" alt="Claude Model 8? GPT-6.3 Astra, RSI, AI Misalignment & More | This Week in AI LIVE" title="Claude Model 8? GPT-6.3 Astra, RSI, AI Misalignment & More | This Week in AI LIVE">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=i_-fIUhi5As" target="_blank">
+      <a href="https://www.youtube.com/watch?v=SX5bS9kyXn0" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=i_-fIUhi5As&title=Microsoft+Just+Revealed+What+AI+Is+Doing+Behind+Closed+Doors%E2%80%A6&lang=en&timestamp=1796915168&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=810">
-          <img src="https://ytcards.demolab.com/?id=i_-fIUhi5As&title=Microsoft+Just+Revealed+What+AI+Is+Doing+Behind+Closed+Doors%E2%80%A6&lang=en&timestamp=1796915168&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=810" alt="Microsoft Just Revealed What AI Is Doing Behind Closed Doors…" title="Microsoft Just Revealed What AI Is Doing Behind Closed Doors…">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=SX5bS9kyXn0&title=Water%2C+food%2C+or+electrical+cyber+disruption+possible+in+next+60+days%3A+Microsoft&lang=en&timestamp=1797048066&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=549">
+          <img src="https://ytcards.demolab.com/?id=SX5bS9kyXn0&title=Water%2C+food%2C+or+electrical+cyber+disruption+possible+in+next+60+days%3A+Microsoft&lang=en&timestamp=1797048066&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=549" alt="Water, food, or electrical cyber disruption possible in next 60 days: Microsoft" title="Water, food, or electrical cyber disruption possible in next 60 days: Microsoft">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=XraiWPIUgxQ" target="_blank">
+      <a href="https://www.youtube.com/watch?v=RK16wu6RoLk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=XraiWPIUgxQ&title=Let%27s+talk+about+AI+hype%2C+the+NSA+warning%2C+and+timelines....&lang=en&timestamp=1796936768&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=378">
-          <img src="https://ytcards.demolab.com/?id=XraiWPIUgxQ&title=Let%27s+talk+about+AI+hype%2C+the+NSA+warning%2C+and+timelines....&lang=en&timestamp=1796936768&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=378" alt="Let's talk about AI hype, the NSA warning, and timelines...." title="Let's talk about AI hype, the NSA warning, and timelines....">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=RK16wu6RoLk&title=We+are+close+to+the+point+of+no+return%3A+AI+expert&lang=en&timestamp=1797030066&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=544">
+          <img src="https://ytcards.demolab.com/?id=RK16wu6RoLk&title=We+are+close+to+the+point+of+no+return%3A+AI+expert&lang=en&timestamp=1797030066&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=544" alt="We are close to the point of no return: AI expert" title="We are close to the point of no return: AI expert">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=R9uABTqAKAE" target="_blank">
+      <a href="https://www.youtube.com/watch?v=2RXplxQB1wQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=R9uABTqAKAE&title=Agents+of+Change%3A+The+Current+State+of+Artificial+Intelligence+Policy&lang=en&timestamp=1796922368&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7331">
-          <img src="https://ytcards.demolab.com/?id=R9uABTqAKAE&title=Agents+of+Change%3A+The+Current+State+of+Artificial+Intelligence+Policy&lang=en&timestamp=1796922368&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7331" alt="Agents of Change: The Current State of Artificial Intelligence Policy" title="Agents of Change: The Current State of Artificial Intelligence Policy">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2RXplxQB1wQ&title=The+REAL+Artificial+Intelligence+%21%21%21&lang=en&timestamp=1797022866&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1020">
+          <img src="https://ytcards.demolab.com/?id=2RXplxQB1wQ&title=The+REAL+Artificial+Intelligence+%21%21%21&lang=en&timestamp=1797022866&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1020" alt="The REAL Artificial Intelligence !!!" title="The REAL Artificial Intelligence !!!">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=p1o-Hw-7lfU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=yANot0ZsjvQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=p1o-Hw-7lfU&title=The+Unsettling+Future+of+Artificial+Intelligence+with+Futurist+Max+King&lang=en&timestamp=1796936768&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3445">
-          <img src="https://ytcards.demolab.com/?id=p1o-Hw-7lfU&title=The+Unsettling+Future+of+Artificial+Intelligence+with+Futurist+Max+King&lang=en&timestamp=1796936768&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3445" alt="The Unsettling Future of Artificial Intelligence with Futurist Max King" title="The Unsettling Future of Artificial Intelligence with Futurist Max King">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=yANot0ZsjvQ&title=Is+the+Human+Mind+Ceding+Center+Stage%3F+%7C+World+Science+Festival&lang=en&timestamp=1797033666&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=5841">
+          <img src="https://ytcards.demolab.com/?id=yANot0ZsjvQ&title=Is+the+Human+Mind+Ceding+Center+Stage%3F+%7C+World+Science+Festival&lang=en&timestamp=1797033666&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=5841" alt="Is the Human Mind Ceding Center Stage? | World Science Festival" title="Is the Human Mind Ceding Center Stage? | World Science Festival">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=GlfvwZXR-jw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=5gE84NszBdE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=GlfvwZXR-jw&title=Will+AI+Destroy+Humanity%2C+or+Do+We+Still+Have+Time%3F+%7C+Dr+Nasir+Baig&lang=en&timestamp=1796911568&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1806">
-          <img src="https://ytcards.demolab.com/?id=GlfvwZXR-jw&title=Will+AI+Destroy+Humanity%2C+or+Do+We+Still+Have+Time%3F+%7C+Dr+Nasir+Baig&lang=en&timestamp=1796911568&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1806" alt="Will AI Destroy Humanity, or Do We Still Have Time? | Dr Nasir Baig" title="Will AI Destroy Humanity, or Do We Still Have Time? | Dr Nasir Baig">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=5gE84NszBdE&title=The+AI+Race+is+Over...+Google+Wins.&lang=en&timestamp=1797012066&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=932">
+          <img src="https://ytcards.demolab.com/?id=5gE84NszBdE&title=The+AI+Race+is+Over...+Google+Wins.&lang=en&timestamp=1797012066&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=932" alt="The AI Race is Over... Google Wins." title="The AI Race is Over... Google Wins.">
         </picture>
       </a>
     </td>
