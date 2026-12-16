@@ -162,56 +162,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=46j3jbAnIWU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=6pXrp2Kvqsw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=46j3jbAnIWU&title=%E2%80%98Cataclysmic%E2%80%99+impact+of+AI+could+be+in+weeks%2C+months%2C+Top+Dem+warns+after+new+wave+of+cyberattacks&lang=en&timestamp=1797181274&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=579">
-          <img src="https://ytcards.demolab.com/?id=46j3jbAnIWU&title=%E2%80%98Cataclysmic%E2%80%99+impact+of+AI+could+be+in+weeks%2C+months%2C+Top+Dem+warns+after+new+wave+of+cyberattacks&lang=en&timestamp=1797181274&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=579" alt="‘Cataclysmic’ impact of AI could be in weeks, months, Top Dem warns after new wave of cyberattacks" title="‘Cataclysmic’ impact of AI could be in weeks, months, Top Dem warns after new wave of cyberattacks">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6pXrp2Kvqsw&title=How+OpenAI+Astra+6.3+Changes+AI+Building&lang=en&timestamp=1797362338&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1689">
+          <img src="https://ytcards.demolab.com/?id=6pXrp2Kvqsw&title=How+OpenAI+Astra+6.3+Changes+AI+Building&lang=en&timestamp=1797362338&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1689" alt="How OpenAI Astra 6.3 Changes AI Building" title="How OpenAI Astra 6.3 Changes AI Building">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=q0t_DRKtg48" target="_blank">
+      <a href="https://www.youtube.com/watch?v=t2ivLRKxnLo" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=q0t_DRKtg48&title=US+and+China+need+to+agree+on+human+control+over+AI%3A+John+Lyons+%7C+ABC+NEWS&lang=en&timestamp=1797210074&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=235">
-          <img src="https://ytcards.demolab.com/?id=q0t_DRKtg48&title=US+and+China+need+to+agree+on+human+control+over+AI%3A+John+Lyons+%7C+ABC+NEWS&lang=en&timestamp=1797210074&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=235" alt="US and China need to agree on human control over AI: John Lyons | ABC NEWS" title="US and China need to agree on human control over AI: John Lyons | ABC NEWS">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=t2ivLRKxnLo&title=Responsible+AI%3A+A+transformation+that+belongs+to+all+%28part+2%29&lang=en&timestamp=1797373138&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=6429">
+          <img src="https://ytcards.demolab.com/?id=t2ivLRKxnLo&title=Responsible+AI%3A+A+transformation+that+belongs+to+all+%28part+2%29&lang=en&timestamp=1797373138&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=6429" alt="Responsible AI: A transformation that belongs to all (part 2)" title="Responsible AI: A transformation that belongs to all (part 2)">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Q2CkSx67tgc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=5O--zMOUKx4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Q2CkSx67tgc&title=The+AI+Creativity+Crisis&lang=en&timestamp=1797181274&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1010">
-          <img src="https://ytcards.demolab.com/?id=Q2CkSx67tgc&title=The+AI+Creativity+Crisis&lang=en&timestamp=1797181274&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1010" alt="The AI Creativity Crisis" title="The AI Creativity Crisis">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=5O--zMOUKx4&title=AI+Expert+WARNS%3A+AI+Won%27t+Just+Replace+Humans%3B+It%27s+Actually+Much+Worse&lang=en&timestamp=1797351538&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1470">
+          <img src="https://ytcards.demolab.com/?id=5O--zMOUKx4&title=AI+Expert+WARNS%3A+AI+Won%27t+Just+Replace+Humans%3B+It%27s+Actually+Much+Worse&lang=en&timestamp=1797351538&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1470" alt="AI Expert WARNS: AI Won't Just Replace Humans; It's Actually Much Worse" title="AI Expert WARNS: AI Won't Just Replace Humans; It's Actually Much Worse">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=XU37Qnqv23o" target="_blank">
+      <a href="https://www.youtube.com/watch?v=wUjO8qWBHeg" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=XU37Qnqv23o&title=Google+Just+Changed+AI+Forever+With+3+Secret+AI+Tools+No+One+Knows+About+Yet+%28%2B16+AI+Updates%29&lang=en&timestamp=1797174074&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1243">
-          <img src="https://ytcards.demolab.com/?id=XU37Qnqv23o&title=Google+Just+Changed+AI+Forever+With+3+Secret+AI+Tools+No+One+Knows+About+Yet+%28%2B16+AI+Updates%29&lang=en&timestamp=1797174074&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1243" alt="Google Just Changed AI Forever With 3 Secret AI Tools No One Knows About Yet (+16 AI Updates)" title="Google Just Changed AI Forever With 3 Secret AI Tools No One Knows About Yet (+16 AI Updates)">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wUjO8qWBHeg&title=Former+Yahoo+CEO%3A+How+to+Find+Your+Next+Big+AI+Idea+%28Without+Copying%29+%7C+Marissa+Mayer&lang=en&timestamp=1797340738&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2770">
+          <img src="https://ytcards.demolab.com/?id=wUjO8qWBHeg&title=Former+Yahoo+CEO%3A+How+to+Find+Your+Next+Big+AI+Idea+%28Without+Copying%29+%7C+Marissa+Mayer&lang=en&timestamp=1797340738&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2770" alt="Former Yahoo CEO: How to Find Your Next Big AI Idea (Without Copying) | Marissa Mayer" title="Former Yahoo CEO: How to Find Your Next Big AI Idea (Without Copying) | Marissa Mayer">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=kmv2qQkKdAo" target="_blank">
+      <a href="https://www.youtube.com/watch?v=CXeDrbsxWO8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=kmv2qQkKdAo&title=AI+Is+Now+Building+Its+Own+Civilization&lang=en&timestamp=1797177674&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=430">
-          <img src="https://ytcards.demolab.com/?id=kmv2qQkKdAo&title=AI+Is+Now+Building+Its+Own+Civilization&lang=en&timestamp=1797177674&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=430" alt="AI Is Now Building Its Own Civilization" title="AI Is Now Building Its Own Civilization">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=CXeDrbsxWO8&title=Trump+and+Xi+face+tough+talks+on+trade%2C+AI+and+Taiwan+at+G20&lang=en&timestamp=1797351538&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=366">
+          <img src="https://ytcards.demolab.com/?id=CXeDrbsxWO8&title=Trump+and+Xi+face+tough+talks+on+trade%2C+AI+and+Taiwan+at+G20&lang=en&timestamp=1797351538&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=366" alt="Trump and Xi face tough talks on trade, AI and Taiwan at G20" title="Trump and Xi face tough talks on trade, AI and Taiwan at G20">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=8qc97zrwfjE" target="_blank">
+      <a href="https://www.youtube.com/watch?v=cNvv-eIi_yo" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=8qc97zrwfjE&title=100+Ways+AI+Will+Change+the+World&lang=en&timestamp=1797177674&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1246">
-          <img src="https://ytcards.demolab.com/?id=8qc97zrwfjE&title=100+Ways+AI+Will+Change+the+World&lang=en&timestamp=1797177674&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1246" alt="100 Ways AI Will Change the World" title="100 Ways AI Will Change the World">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=cNvv-eIi_yo&title=How+to+Learn+AI+in+2027%3A+Complete+Roadmap+for+Students&lang=en&timestamp=1797340738&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=758">
+          <img src="https://ytcards.demolab.com/?id=cNvv-eIi_yo&title=How+to+Learn+AI+in+2027%3A+Complete+Roadmap+for+Students&lang=en&timestamp=1797340738&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=758" alt="How to Learn AI in 2027: Complete Roadmap for Students" title="How to Learn AI in 2027: Complete Roadmap for Students">
         </picture>
       </a>
     </td>
