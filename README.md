@@ -165,56 +165,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=oSygwCXKwLg" target="_blank">
+      <a href="https://www.youtube.com/watch?v=uuyMGlzX_qs" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=oSygwCXKwLg&title=Gary+Marcus+on+Sam+Altman%2C+Dario+Amodei+%26+the+AI+Bubble+Unwinding&lang=en&timestamp=1797600127&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3945">
-          <img src="https://ytcards.demolab.com/?id=oSygwCXKwLg&title=Gary+Marcus+on+Sam+Altman%2C+Dario+Amodei+%26+the+AI+Bubble+Unwinding&lang=en&timestamp=1797600127&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3945" alt="Gary Marcus on Sam Altman, Dario Amodei & the AI Bubble Unwinding" title="Gary Marcus on Sam Altman, Dario Amodei & the AI Bubble Unwinding">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=uuyMGlzX_qs&title=Hi3D+Agent%3A+I+Tried+the+World%E2%80%99s+First+All-in-One+AI+3D+Agent+%28Beyond+GPT-6%3F%29&lang=en&timestamp=1797773766&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=751">
+          <img src="https://ytcards.demolab.com/?id=uuyMGlzX_qs&title=Hi3D+Agent%3A+I+Tried+the+World%E2%80%99s+First+All-in-One+AI+3D+Agent+%28Beyond+GPT-6%3F%29&lang=en&timestamp=1797773766&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=751" alt="Hi3D Agent: I Tried the World’s First All-in-One AI 3D Agent (Beyond GPT-6?)" title="Hi3D Agent: I Tried the World’s First All-in-One AI 3D Agent (Beyond GPT-6?)">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=cXbGDiMxtSA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=YJS7fZ_RASw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=cXbGDiMxtSA&title=7+AI+Security+Tips+NOBODY+Tells+You+%28but+you+NEED+to+do%29&lang=en&timestamp=1797603727&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=802">
-          <img src="https://ytcards.demolab.com/?id=cXbGDiMxtSA&title=7+AI+Security+Tips+NOBODY+Tells+You+%28but+you+NEED+to+do%29&lang=en&timestamp=1797603727&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=802" alt="7 AI Security Tips NOBODY Tells You (but you NEED to do)" title="7 AI Security Tips NOBODY Tells You (but you NEED to do)">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=YJS7fZ_RASw&title=The+Deceitful+Use+of+AI+in+Artist+Coloring+Books+%3A+Color+%26+Chat%2F+Adult+Coloring+&lang=en&timestamp=1797777366&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=895">
+          <img src="https://ytcards.demolab.com/?id=YJS7fZ_RASw&title=The+Deceitful+Use+of+AI+in+Artist+Coloring+Books+%3A+Color+%26+Chat%2F+Adult+Coloring+&lang=en&timestamp=1797777366&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=895" alt="The Deceitful Use of AI in Artist Coloring Books : Color & Chat/ Adult Coloring " title="The Deceitful Use of AI in Artist Coloring Books : Color & Chat/ Adult Coloring ">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=4Q0AzfyXS6I" target="_blank">
+      <a href="https://www.youtube.com/watch?v=vcIk4zXtHKg" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=4Q0AzfyXS6I&title=Will+A.I.+Destroy+Humanity%3F+-+Nate+Soares&lang=en&timestamp=1797592927&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4079">
-          <img src="https://ytcards.demolab.com/?id=4Q0AzfyXS6I&title=Will+A.I.+Destroy+Humanity%3F+-+Nate+Soares&lang=en&timestamp=1797592927&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4079" alt="Will A.I. Destroy Humanity? - Nate Soares" title="Will A.I. Destroy Humanity? - Nate Soares">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=vcIk4zXtHKg&title=Future+of+Jobs+2027&lang=en&timestamp=1797777366&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1306">
+          <img src="https://ytcards.demolab.com/?id=vcIk4zXtHKg&title=Future+of+Jobs+2027&lang=en&timestamp=1797777366&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1306" alt="Future of Jobs 2027" title="Future of Jobs 2027">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=wxa6_HCOGNc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=wyqmyp4a1to" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wxa6_HCOGNc&title=%2B3+5th+Semester+VAC+Artificial+Intelligence+%7C+Unit+1+%26+2+%7C+2+%26+5+Mark+Important+Question+2026&lang=en&timestamp=1797592927&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=892">
-          <img src="https://ytcards.demolab.com/?id=wxa6_HCOGNc&title=%2B3+5th+Semester+VAC+Artificial+Intelligence+%7C+Unit+1+%26+2+%7C+2+%26+5+Mark+Important+Question+2026&lang=en&timestamp=1797592927&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=892" alt="+3 5th Semester VAC Artificial Intelligence | Unit 1 & 2 | 2 & 5 Mark Important Question 2026" title="+3 5th Semester VAC Artificial Intelligence | Unit 1 & 2 | 2 & 5 Mark Important Question 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wyqmyp4a1to&title=I+Created+a+Luxury+Perfume+Commercial+Using+Only+AI&lang=en&timestamp=1797777366&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=346">
+          <img src="https://ytcards.demolab.com/?id=wyqmyp4a1to&title=I+Created+a+Luxury+Perfume+Commercial+Using+Only+AI&lang=en&timestamp=1797777366&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=346" alt="I Created a Luxury Perfume Commercial Using Only AI" title="I Created a Luxury Perfume Commercial Using Only AI">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=bRgjOdnzWdM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=VOcHp9yFFkA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=bRgjOdnzWdM&title=1.5+Hr+FREE+ARTIFICIAL+INTELLIGENCE+TRAINING+-+18th+DEC+2026&lang=en&timestamp=1797610927&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=5403">
-          <img src="https://ytcards.demolab.com/?id=bRgjOdnzWdM&title=1.5+Hr+FREE+ARTIFICIAL+INTELLIGENCE+TRAINING+-+18th+DEC+2026&lang=en&timestamp=1797610927&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=5403" alt="1.5 Hr FREE ARTIFICIAL INTELLIGENCE TRAINING - 18th DEC 2026" title="1.5 Hr FREE ARTIFICIAL INTELLIGENCE TRAINING - 18th DEC 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=VOcHp9yFFkA&title=Should+We+Be+AFRAID+of+AI%3F+Anthropic+Co-Founder+Jack+Clark+Answers&lang=en&timestamp=1797759366&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7611">
+          <img src="https://ytcards.demolab.com/?id=VOcHp9yFFkA&title=Should+We+Be+AFRAID+of+AI%3F+Anthropic+Co-Founder+Jack+Clark+Answers&lang=en&timestamp=1797759366&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7611" alt="Should We Be AFRAID of AI? Anthropic Co-Founder Jack Clark Answers" title="Should We Be AFRAID of AI? Anthropic Co-Founder Jack Clark Answers">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=_leF7yoosyM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=q2BPmG08M9E" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=_leF7yoosyM&title=Should+US+Spies+Help+US+AI+Companies%3F&lang=en&timestamp=1797618127&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2327">
-          <img src="https://ytcards.demolab.com/?id=_leF7yoosyM&title=Should+US+Spies+Help+US+AI+Companies%3F&lang=en&timestamp=1797618127&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2327" alt="Should US Spies Help US AI Companies?" title="Should US Spies Help US AI Companies?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=q2BPmG08M9E&title=Digital+Marketing+Full+Course+2027+In+24+Hrs+%7C+Digital+Marketing+Tutorial+For+Beginners+%7CSimplilearn&lang=en&timestamp=1797784566&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=78535">
+          <img src="https://ytcards.demolab.com/?id=q2BPmG08M9E&title=Digital+Marketing+Full+Course+2027+In+24+Hrs+%7C+Digital+Marketing+Tutorial+For+Beginners+%7CSimplilearn&lang=en&timestamp=1797784566&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=78535" alt="Digital Marketing Full Course 2027 In 24 Hrs | Digital Marketing Tutorial For Beginners |Simplilearn" title="Digital Marketing Full Course 2027 In 24 Hrs | Digital Marketing Tutorial For Beginners |Simplilearn">
         </picture>
       </a>
     </td>
