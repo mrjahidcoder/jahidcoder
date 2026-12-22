@@ -166,56 +166,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=uuyMGlzX_qs" target="_blank">
+      <a href="https://www.youtube.com/watch?v=2esNdX4-djY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=uuyMGlzX_qs&title=Hi3D+Agent%3A+I+Tried+the+World%E2%80%99s+First+All-in-One+AI+3D+Agent+%28Beyond+GPT-6%3F%29&lang=en&timestamp=1797773766&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=751">
-          <img src="https://ytcards.demolab.com/?id=uuyMGlzX_qs&title=Hi3D+Agent%3A+I+Tried+the+World%E2%80%99s+First+All-in-One+AI+3D+Agent+%28Beyond+GPT-6%3F%29&lang=en&timestamp=1797773766&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=751" alt="Hi3D Agent: I Tried the World’s First All-in-One AI 3D Agent (Beyond GPT-6?)" title="Hi3D Agent: I Tried the World’s First All-in-One AI 3D Agent (Beyond GPT-6?)">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2esNdX4-djY&title=AI+Trends+2027%3A+What%27s+Next+for+AI+Agents+%26+Agentic+AI%3F&lang=en&timestamp=1797857701&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1053">
+          <img src="https://ytcards.demolab.com/?id=2esNdX4-djY&title=AI+Trends+2027%3A+What%27s+Next+for+AI+Agents+%26+Agentic+AI%3F&lang=en&timestamp=1797857701&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1053" alt="AI Trends 2027: What's Next for AI Agents & Agentic AI?" title="AI Trends 2027: What's Next for AI Agents & Agentic AI?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=YJS7fZ_RASw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=dz1MC7_v7L0" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=YJS7fZ_RASw&title=The+Deceitful+Use+of+AI+in+Artist+Coloring+Books+%3A+Color+%26+Chat%2F+Adult+Coloring+&lang=en&timestamp=1797777366&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=895">
-          <img src="https://ytcards.demolab.com/?id=YJS7fZ_RASw&title=The+Deceitful+Use+of+AI+in+Artist+Coloring+Books+%3A+Color+%26+Chat%2F+Adult+Coloring+&lang=en&timestamp=1797777366&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=895" alt="The Deceitful Use of AI in Artist Coloring Books : Color & Chat/ Adult Coloring " title="The Deceitful Use of AI in Artist Coloring Books : Color & Chat/ Adult Coloring ">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=dz1MC7_v7L0&title=Rogue+model+holds+virtual+wedding%2C+creates+daughter%3A+OpenAI+cuts+it+off&lang=en&timestamp=1797872101&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=711">
+          <img src="https://ytcards.demolab.com/?id=dz1MC7_v7L0&title=Rogue+model+holds+virtual+wedding%2C+creates+daughter%3A+OpenAI+cuts+it+off&lang=en&timestamp=1797872101&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=711" alt="Rogue model holds virtual wedding, creates daughter: OpenAI cuts it off" title="Rogue model holds virtual wedding, creates daughter: OpenAI cuts it off">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=vcIk4zXtHKg" target="_blank">
+      <a href="https://www.youtube.com/watch?v=gEzGw3HJlyw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=vcIk4zXtHKg&title=Future+of+Jobs+2027&lang=en&timestamp=1797777366&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1306">
-          <img src="https://ytcards.demolab.com/?id=vcIk4zXtHKg&title=Future+of+Jobs+2027&lang=en&timestamp=1797777366&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1306" alt="Future of Jobs 2027" title="Future of Jobs 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gEzGw3HJlyw&title=US+at+risk+of+%27AI+Chernobyl%2C%27+former+Google+AI+engineer+says&lang=en&timestamp=1797868501&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=185">
+          <img src="https://ytcards.demolab.com/?id=gEzGw3HJlyw&title=US+at+risk+of+%27AI+Chernobyl%2C%27+former+Google+AI+engineer+says&lang=en&timestamp=1797868501&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=185" alt="US at risk of 'AI Chernobyl,' former Google AI engineer says" title="US at risk of 'AI Chernobyl,' former Google AI engineer says">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=wyqmyp4a1to" target="_blank">
+      <a href="https://www.youtube.com/watch?v=wSDl5gU9Ids" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wyqmyp4a1to&title=I+Created+a+Luxury+Perfume+Commercial+Using+Only+AI&lang=en&timestamp=1797777366&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=346">
-          <img src="https://ytcards.demolab.com/?id=wyqmyp4a1to&title=I+Created+a+Luxury+Perfume+Commercial+Using+Only+AI&lang=en&timestamp=1797777366&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=346" alt="I Created a Luxury Perfume Commercial Using Only AI" title="I Created a Luxury Perfume Commercial Using Only AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wSDl5gU9Ids&title=World+Leaders+Raise+Alarm+On+How+AI+Spiral+Out+Of+Control+%26+Shut+Down+Cities+To+A+48-Hour+Blackout&lang=en&timestamp=1797875701&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=428">
+          <img src="https://ytcards.demolab.com/?id=wSDl5gU9Ids&title=World+Leaders+Raise+Alarm+On+How+AI+Spiral+Out+Of+Control+%26+Shut+Down+Cities+To+A+48-Hour+Blackout&lang=en&timestamp=1797875701&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=428" alt="World Leaders Raise Alarm On How AI Spiral Out Of Control & Shut Down Cities To A 48-Hour Blackout" title="World Leaders Raise Alarm On How AI Spiral Out Of Control & Shut Down Cities To A 48-Hour Blackout">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=VOcHp9yFFkA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=9eELCO64kLw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=VOcHp9yFFkA&title=Should+We+Be+AFRAID+of+AI%3F+Anthropic+Co-Founder+Jack+Clark+Answers&lang=en&timestamp=1797759366&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7611">
-          <img src="https://ytcards.demolab.com/?id=VOcHp9yFFkA&title=Should+We+Be+AFRAID+of+AI%3F+Anthropic+Co-Founder+Jack+Clark+Answers&lang=en&timestamp=1797759366&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7611" alt="Should We Be AFRAID of AI? Anthropic Co-Founder Jack Clark Answers" title="Should We Be AFRAID of AI? Anthropic Co-Founder Jack Clark Answers">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9eELCO64kLw&title=Why+Cyberattacks+Are+Just+the+Beginning+%7C+An+AI+Deepdive&lang=en&timestamp=1797886501&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1307">
+          <img src="https://ytcards.demolab.com/?id=9eELCO64kLw&title=Why+Cyberattacks+Are+Just+the+Beginning+%7C+An+AI+Deepdive&lang=en&timestamp=1797886501&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1307" alt="Why Cyberattacks Are Just the Beginning | An AI Deepdive" title="Why Cyberattacks Are Just the Beginning | An AI Deepdive">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=q2BPmG08M9E" target="_blank">
+      <a href="https://www.youtube.com/watch?v=NNCJWHP1YsM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=q2BPmG08M9E&title=Digital+Marketing+Full+Course+2027+In+24+Hrs+%7C+Digital+Marketing+Tutorial+For+Beginners+%7CSimplilearn&lang=en&timestamp=1797784566&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=78535">
-          <img src="https://ytcards.demolab.com/?id=q2BPmG08M9E&title=Digital+Marketing+Full+Course+2027+In+24+Hrs+%7C+Digital+Marketing+Tutorial+For+Beginners+%7CSimplilearn&lang=en&timestamp=1797784566&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=78535" alt="Digital Marketing Full Course 2027 In 24 Hrs | Digital Marketing Tutorial For Beginners |Simplilearn" title="Digital Marketing Full Course 2027 In 24 Hrs | Digital Marketing Tutorial For Beginners |Simplilearn">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NNCJWHP1YsM&title=AI+Was+Supposed+to+Replace+Software+Engineers&lang=en&timestamp=1797868501&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1233">
+          <img src="https://ytcards.demolab.com/?id=NNCJWHP1YsM&title=AI+Was+Supposed+to+Replace+Software+Engineers&lang=en&timestamp=1797868501&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1233" alt="AI Was Supposed to Replace Software Engineers" title="AI Was Supposed to Replace Software Engineers">
         </picture>
       </a>
     </td>
