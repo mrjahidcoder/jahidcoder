@@ -167,56 +167,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=2esNdX4-djY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=RQAjmxA21yQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2esNdX4-djY&title=AI+Trends+2027%3A+What%27s+Next+for+AI+Agents+%26+Agentic+AI%3F&lang=en&timestamp=1797857701&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1053">
-          <img src="https://ytcards.demolab.com/?id=2esNdX4-djY&title=AI+Trends+2027%3A+What%27s+Next+for+AI+Agents+%26+Agentic+AI%3F&lang=en&timestamp=1797857701&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1053" alt="AI Trends 2027: What's Next for AI Agents & Agentic AI?" title="AI Trends 2027: What's Next for AI Agents & Agentic AI?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=RQAjmxA21yQ&title=Mathematicians+Were+Wrong+About+What+AI+Could+Do&lang=en&timestamp=1798049940&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3428">
+          <img src="https://ytcards.demolab.com/?id=RQAjmxA21yQ&title=Mathematicians+Were+Wrong+About+What+AI+Could+Do&lang=en&timestamp=1798049940&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3428" alt="Mathematicians Were Wrong About What AI Could Do" title="Mathematicians Were Wrong About What AI Could Do">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=dz1MC7_v7L0" target="_blank">
+      <a href="https://www.youtube.com/watch?v=5snuZNHUkDw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=dz1MC7_v7L0&title=Rogue+model+holds+virtual+wedding%2C+creates+daughter%3A+OpenAI+cuts+it+off&lang=en&timestamp=1797872101&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=711">
-          <img src="https://ytcards.demolab.com/?id=dz1MC7_v7L0&title=Rogue+model+holds+virtual+wedding%2C+creates+daughter%3A+OpenAI+cuts+it+off&lang=en&timestamp=1797872101&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=711" alt="Rogue model holds virtual wedding, creates daughter: OpenAI cuts it off" title="Rogue model holds virtual wedding, creates daughter: OpenAI cuts it off">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=5snuZNHUkDw&title=Meditation%2C+reality+%26+AI+%7C+Yuval+Noah+Harari&lang=en&timestamp=1798049940&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4105">
+          <img src="https://ytcards.demolab.com/?id=5snuZNHUkDw&title=Meditation%2C+reality+%26+AI+%7C+Yuval+Noah+Harari&lang=en&timestamp=1798049940&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4105" alt="Meditation, reality & AI | Yuval Noah Harari" title="Meditation, reality & AI | Yuval Noah Harari">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=gEzGw3HJlyw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=I4FYTtg908g" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gEzGw3HJlyw&title=US+at+risk+of+%27AI+Chernobyl%2C%27+former+Google+AI+engineer+says&lang=en&timestamp=1797868501&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=185">
-          <img src="https://ytcards.demolab.com/?id=gEzGw3HJlyw&title=US+at+risk+of+%27AI+Chernobyl%2C%27+former+Google+AI+engineer+says&lang=en&timestamp=1797868501&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=185" alt="US at risk of 'AI Chernobyl,' former Google AI engineer says" title="US at risk of 'AI Chernobyl,' former Google AI engineer says">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=I4FYTtg908g&title=Are+Humans+Losing+Control+of+AI%3F+%7C+The+Palki+Sharma+Show+%7C+IGR&lang=en&timestamp=1798049940&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=332">
+          <img src="https://ytcards.demolab.com/?id=I4FYTtg908g&title=Are+Humans+Losing+Control+of+AI%3F+%7C+The+Palki+Sharma+Show+%7C+IGR&lang=en&timestamp=1798049940&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=332" alt="Are Humans Losing Control of AI? | The Palki Sharma Show | IGR" title="Are Humans Losing Control of AI? | The Palki Sharma Show | IGR">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=wSDl5gU9Ids" target="_blank">
+      <a href="https://www.youtube.com/watch?v=ySW-y_MiKy8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wSDl5gU9Ids&title=World+Leaders+Raise+Alarm+On+How+AI+Spiral+Out+Of+Control+%26+Shut+Down+Cities+To+A+48-Hour+Blackout&lang=en&timestamp=1797875701&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=428">
-          <img src="https://ytcards.demolab.com/?id=wSDl5gU9Ids&title=World+Leaders+Raise+Alarm+On+How+AI+Spiral+Out+Of+Control+%26+Shut+Down+Cities+To+A+48-Hour+Blackout&lang=en&timestamp=1797875701&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=428" alt="World Leaders Raise Alarm On How AI Spiral Out Of Control & Shut Down Cities To A 48-Hour Blackout" title="World Leaders Raise Alarm On How AI Spiral Out Of Control & Shut Down Cities To A 48-Hour Blackout">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ySW-y_MiKy8&title=How+to+Become+an+AI+Engineer+in+2027+%E2%80%94+Complete+Roadmap+for+Beginners&lang=en&timestamp=1798039140&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=408">
+          <img src="https://ytcards.demolab.com/?id=ySW-y_MiKy8&title=How+to+Become+an+AI+Engineer+in+2027+%E2%80%94+Complete+Roadmap+for+Beginners&lang=en&timestamp=1798039140&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=408" alt="How to Become an AI Engineer in 2027 — Complete Roadmap for Beginners" title="How to Become an AI Engineer in 2027 — Complete Roadmap for Beginners">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=9eELCO64kLw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=EKmdaYd6W4g" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9eELCO64kLw&title=Why+Cyberattacks+Are+Just+the+Beginning+%7C+An+AI+Deepdive&lang=en&timestamp=1797886501&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1307">
-          <img src="https://ytcards.demolab.com/?id=9eELCO64kLw&title=Why+Cyberattacks+Are+Just+the+Beginning+%7C+An+AI+Deepdive&lang=en&timestamp=1797886501&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1307" alt="Why Cyberattacks Are Just the Beginning | An AI Deepdive" title="Why Cyberattacks Are Just the Beginning | An AI Deepdive">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=EKmdaYd6W4g&title=Ep+651+-+McChristmas+%28feat.+Nate+Marshall%29&lang=en&timestamp=1798031940&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4578">
+          <img src="https://ytcards.demolab.com/?id=EKmdaYd6W4g&title=Ep+651+-+McChristmas+%28feat.+Nate+Marshall%29&lang=en&timestamp=1798031940&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4578" alt="Ep 651 - McChristmas (feat. Nate Marshall)" title="Ep 651 - McChristmas (feat. Nate Marshall)">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=NNCJWHP1YsM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=E28Ro5IMDfs" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NNCJWHP1YsM&title=AI+Was+Supposed+to+Replace+Software+Engineers&lang=en&timestamp=1797868501&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1233">
-          <img src="https://ytcards.demolab.com/?id=NNCJWHP1YsM&title=AI+Was+Supposed+to+Replace+Software+Engineers&lang=en&timestamp=1797868501&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1233" alt="AI Was Supposed to Replace Software Engineers" title="AI Was Supposed to Replace Software Engineers">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=E28Ro5IMDfs&title=What+Can+an+AI+Ring+Actually+Do%3F+Vocci+AI+Ring+Hands-On&lang=en&timestamp=1798039140&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=296">
+          <img src="https://ytcards.demolab.com/?id=E28Ro5IMDfs&title=What+Can+an+AI+Ring+Actually+Do%3F+Vocci+AI+Ring+Hands-On&lang=en&timestamp=1798039140&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=296" alt="What Can an AI Ring Actually Do? Vocci AI Ring Hands-On" title="What Can an AI Ring Actually Do? Vocci AI Ring Hands-On">
         </picture>
       </a>
     </td>
