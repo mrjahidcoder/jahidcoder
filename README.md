@@ -168,56 +168,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=RQAjmxA21yQ" target="_blank">
+      <a href="https://www.youtube.com/watch?v=AsiIya5HanU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=RQAjmxA21yQ&title=Mathematicians+Were+Wrong+About+What+AI+Could+Do&lang=en&timestamp=1798049940&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3428">
-          <img src="https://ytcards.demolab.com/?id=RQAjmxA21yQ&title=Mathematicians+Were+Wrong+About+What+AI+Could+Do&lang=en&timestamp=1798049940&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3428" alt="Mathematicians Were Wrong About What AI Could Do" title="Mathematicians Were Wrong About What AI Could Do">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=AsiIya5HanU&title=What+to+expect+from+AI+in+2027&lang=en&timestamp=1798243204&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1607">
+          <img src="https://ytcards.demolab.com/?id=AsiIya5HanU&title=What+to+expect+from+AI+in+2027&lang=en&timestamp=1798243204&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1607" alt="What to expect from AI in 2027" title="What to expect from AI in 2027">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=5snuZNHUkDw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=iktWI2XlXcQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=5snuZNHUkDw&title=Meditation%2C+reality+%26+AI+%7C+Yuval+Noah+Harari&lang=en&timestamp=1798049940&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4105">
-          <img src="https://ytcards.demolab.com/?id=5snuZNHUkDw&title=Meditation%2C+reality+%26+AI+%7C+Yuval+Noah+Harari&lang=en&timestamp=1798049940&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4105" alt="Meditation, reality & AI | Yuval Noah Harari" title="Meditation, reality & AI | Yuval Noah Harari">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=iktWI2XlXcQ&title=2026%3A+the+year+AI+began+acting+autonomously&lang=en&timestamp=1798221604&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=179">
+          <img src="https://ytcards.demolab.com/?id=iktWI2XlXcQ&title=2026%3A+the+year+AI+began+acting+autonomously&lang=en&timestamp=1798221604&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=179" alt="2026: the year AI began acting autonomously" title="2026: the year AI began acting autonomously">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=I4FYTtg908g" target="_blank">
+      <a href="https://www.youtube.com/watch?v=UO-52B0O-hk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=I4FYTtg908g&title=Are+Humans+Losing+Control+of+AI%3F+%7C+The+Palki+Sharma+Show+%7C+IGR&lang=en&timestamp=1798049940&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=332">
-          <img src="https://ytcards.demolab.com/?id=I4FYTtg908g&title=Are+Humans+Losing+Control+of+AI%3F+%7C+The+Palki+Sharma+Show+%7C+IGR&lang=en&timestamp=1798049940&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=332" alt="Are Humans Losing Control of AI? | The Palki Sharma Show | IGR" title="Are Humans Losing Control of AI? | The Palki Sharma Show | IGR">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UO-52B0O-hk&title=Pope+Leo+XIV+is+sounding+the+alarm+on+artificial+intelligence+risks+during+his+Christmas+address+Urb&lang=en&timestamp=1798258984&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=44">
+          <img src="https://ytcards.demolab.com/?id=UO-52B0O-hk&title=Pope+Leo+XIV+is+sounding+the+alarm+on+artificial+intelligence+risks+during+his+Christmas+address+Urb&lang=en&timestamp=1798258984&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=44" alt="Pope Leo XIV is sounding the alarm on artificial intelligence risks during his Christmas address Urb" title="Pope Leo XIV is sounding the alarm on artificial intelligence risks during his Christmas address Urb">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ySW-y_MiKy8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=ssV4K7wIlk4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ySW-y_MiKy8&title=How+to+Become+an+AI+Engineer+in+2027+%E2%80%94+Complete+Roadmap+for+Beginners&lang=en&timestamp=1798039140&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=408">
-          <img src="https://ytcards.demolab.com/?id=ySW-y_MiKy8&title=How+to+Become+an+AI+Engineer+in+2027+%E2%80%94+Complete+Roadmap+for+Beginners&lang=en&timestamp=1798039140&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=408" alt="How to Become an AI Engineer in 2027 — Complete Roadmap for Beginners" title="How to Become an AI Engineer in 2027 — Complete Roadmap for Beginners">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ssV4K7wIlk4&title=The+King+warns+AI+could+%E2%80%98eclipse+the+light+of+humanity%E2%80%99+%7C+LBC+reaction&lang=en&timestamp=1798218004&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1751">
+          <img src="https://ytcards.demolab.com/?id=ssV4K7wIlk4&title=The+King+warns+AI+could+%E2%80%98eclipse+the+light+of+humanity%E2%80%99+%7C+LBC+reaction&lang=en&timestamp=1798218004&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1751" alt="The King warns AI could ‘eclipse the light of humanity’ | LBC reaction" title="The King warns AI could ‘eclipse the light of humanity’ | LBC reaction">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=EKmdaYd6W4g" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Lu9BDYBUQrk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=EKmdaYd6W4g&title=Ep+651+-+McChristmas+%28feat.+Nate+Marshall%29&lang=en&timestamp=1798031940&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4578">
-          <img src="https://ytcards.demolab.com/?id=EKmdaYd6W4g&title=Ep+651+-+McChristmas+%28feat.+Nate+Marshall%29&lang=en&timestamp=1798031940&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4578" alt="Ep 651 - McChristmas (feat. Nate Marshall)" title="Ep 651 - McChristmas (feat. Nate Marshall)">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Lu9BDYBUQrk&title=2027+Will+Be+Brutal.+You+Need+To+Be+Ready%21&lang=en&timestamp=1798221604&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1452">
+          <img src="https://ytcards.demolab.com/?id=Lu9BDYBUQrk&title=2027+Will+Be+Brutal.+You+Need+To+Be+Ready%21&lang=en&timestamp=1798221604&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1452" alt="2027 Will Be Brutal. You Need To Be Ready!" title="2027 Will Be Brutal. You Need To Be Ready!">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=E28Ro5IMDfs" target="_blank">
+      <a href="https://www.youtube.com/watch?v=SxHFIvZ_0VU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=E28Ro5IMDfs&title=What+Can+an+AI+Ring+Actually+Do%3F+Vocci+AI+Ring+Hands-On&lang=en&timestamp=1798039140&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=296">
-          <img src="https://ytcards.demolab.com/?id=E28Ro5IMDfs&title=What+Can+an+AI+Ring+Actually+Do%3F+Vocci+AI+Ring+Hands-On&lang=en&timestamp=1798039140&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=296" alt="What Can an AI Ring Actually Do? Vocci AI Ring Hands-On" title="What Can an AI Ring Actually Do? Vocci AI Ring Hands-On">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=SxHFIvZ_0VU&title=AI+Anxiety+or+Layoff+Fears%3FJapan%27s+Name+For+World%27s+Artificial+Intelligence+Slop+%7C+Firstpost+America&lang=en&timestamp=1798218004&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=348">
+          <img src="https://ytcards.demolab.com/?id=SxHFIvZ_0VU&title=AI+Anxiety+or+Layoff+Fears%3FJapan%27s+Name+For+World%27s+Artificial+Intelligence+Slop+%7C+Firstpost+America&lang=en&timestamp=1798218004&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=348" alt="AI Anxiety or Layoff Fears?Japan's Name For World's Artificial Intelligence Slop | Firstpost America" title="AI Anxiety or Layoff Fears?Japan's Name For World's Artificial Intelligence Slop | Firstpost America">
         </picture>
       </a>
     </td>
