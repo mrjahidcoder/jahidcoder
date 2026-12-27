@@ -169,56 +169,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=AsiIya5HanU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=N2xLK22bAhs" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=AsiIya5HanU&title=What+to+expect+from+AI+in+2027&lang=en&timestamp=1798243204&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1607">
-          <img src="https://ytcards.demolab.com/?id=AsiIya5HanU&title=What+to+expect+from+AI+in+2027&lang=en&timestamp=1798243204&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1607" alt="What to expect from AI in 2027" title="What to expect from AI in 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=N2xLK22bAhs&title=What+Exactly+Is+Artificial+Intelligence%3F+And+How+Does+It+Really+Work%3F&lang=en&timestamp=1798325373&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=499">
+          <img src="https://ytcards.demolab.com/?id=N2xLK22bAhs&title=What+Exactly+Is+Artificial+Intelligence%3F+And+How+Does+It+Really+Work%3F&lang=en&timestamp=1798325373&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=499" alt="What Exactly Is Artificial Intelligence? And How Does It Really Work?" title="What Exactly Is Artificial Intelligence? And How Does It Really Work?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=iktWI2XlXcQ" target="_blank">
+      <a href="https://www.youtube.com/watch?v=8Wbm0avdtic" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=iktWI2XlXcQ&title=2026%3A+the+year+AI+began+acting+autonomously&lang=en&timestamp=1798221604&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=179">
-          <img src="https://ytcards.demolab.com/?id=iktWI2XlXcQ&title=2026%3A+the+year+AI+began+acting+autonomously&lang=en&timestamp=1798221604&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=179" alt="2026: the year AI began acting autonomously" title="2026: the year AI began acting autonomously">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=8Wbm0avdtic&title=Artificial+Intelligence+Must+Die.&lang=en&timestamp=1798314573&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1639">
+          <img src="https://ytcards.demolab.com/?id=8Wbm0avdtic&title=Artificial+Intelligence+Must+Die.&lang=en&timestamp=1798314573&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1639" alt="Artificial Intelligence Must Die." title="Artificial Intelligence Must Die.">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=UO-52B0O-hk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=QHnCyfTEmV4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UO-52B0O-hk&title=Pope+Leo+XIV+is+sounding+the+alarm+on+artificial+intelligence+risks+during+his+Christmas+address+Urb&lang=en&timestamp=1798258984&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=44">
-          <img src="https://ytcards.demolab.com/?id=UO-52B0O-hk&title=Pope+Leo+XIV+is+sounding+the+alarm+on+artificial+intelligence+risks+during+his+Christmas+address+Urb&lang=en&timestamp=1798258984&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=44" alt="Pope Leo XIV is sounding the alarm on artificial intelligence risks during his Christmas address Urb" title="Pope Leo XIV is sounding the alarm on artificial intelligence risks during his Christmas address Urb">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=QHnCyfTEmV4&title=AI+reports+from+2026+%7C+60+Minutes+Full+Episodes&lang=en&timestamp=1798289373&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=6408">
+          <img src="https://ytcards.demolab.com/?id=QHnCyfTEmV4&title=AI+reports+from+2026+%7C+60+Minutes+Full+Episodes&lang=en&timestamp=1798289373&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=6408" alt="AI reports from 2026 | 60 Minutes Full Episodes" title="AI reports from 2026 | 60 Minutes Full Episodes">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ssV4K7wIlk4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=T99XqdoOYKA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ssV4K7wIlk4&title=The+King+warns+AI+could+%E2%80%98eclipse+the+light+of+humanity%E2%80%99+%7C+LBC+reaction&lang=en&timestamp=1798218004&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1751">
-          <img src="https://ytcards.demolab.com/?id=ssV4K7wIlk4&title=The+King+warns+AI+could+%E2%80%98eclipse+the+light+of+humanity%E2%80%99+%7C+LBC+reaction&lang=en&timestamp=1798218004&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1751" alt="The King warns AI could ‘eclipse the light of humanity’ | LBC reaction" title="The King warns AI could ‘eclipse the light of humanity’ | LBC reaction">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=T99XqdoOYKA&title=Ex-Google+CEO%3A+No+One+Sees+How+Bad+This+Is+About+To+Get&lang=en&timestamp=1798303773&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1546">
+          <img src="https://ytcards.demolab.com/?id=T99XqdoOYKA&title=Ex-Google+CEO%3A+No+One+Sees+How+Bad+This+Is+About+To+Get&lang=en&timestamp=1798303773&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1546" alt="Ex-Google CEO: No One Sees How Bad This Is About To Get" title="Ex-Google CEO: No One Sees How Bad This Is About To Get">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Lu9BDYBUQrk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=sKakSRGdYHs" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Lu9BDYBUQrk&title=2027+Will+Be+Brutal.+You+Need+To+Be+Ready%21&lang=en&timestamp=1798221604&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1452">
-          <img src="https://ytcards.demolab.com/?id=Lu9BDYBUQrk&title=2027+Will+Be+Brutal.+You+Need+To+Be+Ready%21&lang=en&timestamp=1798221604&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1452" alt="2027 Will Be Brutal. You Need To Be Ready!" title="2027 Will Be Brutal. You Need To Be Ready!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=sKakSRGdYHs&title=Pope+Leo+warns+about+artificial+intelligence+in+Christmas+message&lang=en&timestamp=1798278573&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=46">
+          <img src="https://ytcards.demolab.com/?id=sKakSRGdYHs&title=Pope+Leo+warns+about+artificial+intelligence+in+Christmas+message&lang=en&timestamp=1798278573&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=46" alt="Pope Leo warns about artificial intelligence in Christmas message" title="Pope Leo warns about artificial intelligence in Christmas message">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=SxHFIvZ_0VU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=IGtJ_O40qXY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=SxHFIvZ_0VU&title=AI+Anxiety+or+Layoff+Fears%3FJapan%27s+Name+For+World%27s+Artificial+Intelligence+Slop+%7C+Firstpost+America&lang=en&timestamp=1798218004&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=348">
-          <img src="https://ytcards.demolab.com/?id=SxHFIvZ_0VU&title=AI+Anxiety+or+Layoff+Fears%3FJapan%27s+Name+For+World%27s+Artificial+Intelligence+Slop+%7C+Firstpost+America&lang=en&timestamp=1798218004&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=348" alt="AI Anxiety or Layoff Fears?Japan's Name For World's Artificial Intelligence Slop | Firstpost America" title="AI Anxiety or Layoff Fears?Japan's Name For World's Artificial Intelligence Slop | Firstpost America">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=IGtJ_O40qXY&title=Eric+Weinstein%3A+What+I+Told+My+Kids+About+The+AI+Future&lang=en&timestamp=1798314573&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2330">
+          <img src="https://ytcards.demolab.com/?id=IGtJ_O40qXY&title=Eric+Weinstein%3A+What+I+Told+My+Kids+About+The+AI+Future&lang=en&timestamp=1798314573&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2330" alt="Eric Weinstein: What I Told My Kids About The AI Future" title="Eric Weinstein: What I Told My Kids About The AI Future">
         </picture>
       </a>
     </td>
