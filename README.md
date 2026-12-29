@@ -171,56 +171,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=PwEQuQYn0ZY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=2sw2yBCiCWA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=PwEQuQYn0ZY&title=The+dangers+of+AI+are+growing%2C+so+why+aren%E2%80%99t+we+slowing+down+the+AI+race%3F&lang=en&timestamp=1798402579&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=448">
-          <img src="https://ytcards.demolab.com/?id=PwEQuQYn0ZY&title=The+dangers+of+AI+are+growing%2C+so+why+aren%E2%80%99t+we+slowing+down+the+AI+race%3F&lang=en&timestamp=1798402579&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=448" alt="The dangers of AI are growing, so why aren’t we slowing down the AI race?" title="The dangers of AI are growing, so why aren’t we slowing down the AI race?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2sw2yBCiCWA&title=AI+DOOMSDAY%3A+Nobel+prize+winner+details+what+he%27s+WORRIED+ABOUT&lang=en&timestamp=1798514464&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=564">
+          <img src="https://ytcards.demolab.com/?id=2sw2yBCiCWA&title=AI+DOOMSDAY%3A+Nobel+prize+winner+details+what+he%27s+WORRIED+ABOUT&lang=en&timestamp=1798514464&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=564" alt="AI DOOMSDAY: Nobel prize winner details what he's WORRIED ABOUT" title="AI DOOMSDAY: Nobel prize winner details what he's WORRIED ABOUT">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=JB5VULMRP5I" target="_blank">
+      <a href="https://www.youtube.com/watch?v=q3MnMQ8ttLY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=JB5VULMRP5I&title=This+Week+with+George+Stephanopoulos+Full+Broadcast+-+Sunday%2C+December+27%2C+2026&lang=en&timestamp=1798398979&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2826">
-          <img src="https://ytcards.demolab.com/?id=JB5VULMRP5I&title=This+Week+with+George+Stephanopoulos+Full+Broadcast+-+Sunday%2C+December+27%2C+2026&lang=en&timestamp=1798398979&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2826" alt="This Week with George Stephanopoulos Full Broadcast - Sunday, December 27, 2026" title="This Week with George Stephanopoulos Full Broadcast - Sunday, December 27, 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=q3MnMQ8ttLY&title=AI+was+HARD+Until+I+Learned+these+Fundamentals+%7C+AI+System+Design+Course+%231&lang=en&timestamp=1798478464&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1807">
+          <img src="https://ytcards.demolab.com/?id=q3MnMQ8ttLY&title=AI+was+HARD+Until+I+Learned+these+Fundamentals+%7C+AI+System+Design+Course+%231&lang=en&timestamp=1798478464&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1807" alt="AI was HARD Until I Learned these Fundamentals | AI System Design Course #1" title="AI was HARD Until I Learned these Fundamentals | AI System Design Course #1">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=AyG9y95ZJpk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=aC2qcJDXvww" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=AyG9y95ZJpk&title=If+humans+lose+control+of+AI%2C+%E2%80%98the+results+could+be+cataclysmic%E2%80%99%3A+Sanders&lang=en&timestamp=1798391779&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=428">
-          <img src="https://ytcards.demolab.com/?id=AyG9y95ZJpk&title=If+humans+lose+control+of+AI%2C+%E2%80%98the+results+could+be+cataclysmic%E2%80%99%3A+Sanders&lang=en&timestamp=1798391779&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=428" alt="If humans lose control of AI, ‘the results could be cataclysmic’: Sanders" title="If humans lose control of AI, ‘the results could be cataclysmic’: Sanders">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=aC2qcJDXvww&title=The+DEATH+of+Operating+Systems+Has+Begun%21&lang=en&timestamp=1798522264&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=685">
+          <img src="https://ytcards.demolab.com/?id=aC2qcJDXvww&title=The+DEATH+of+Operating+Systems+Has+Begun%21&lang=en&timestamp=1798522264&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=685" alt="The DEATH of Operating Systems Has Begun!" title="The DEATH of Operating Systems Has Begun!">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=JoJ4ex8SRWE" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Yw-A3DE1V0w" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=JoJ4ex8SRWE&title=Sam+Altman+Just+Asked+the+U.S.+to+Cap+AI+-+What+Did+He+See%3F&lang=en&timestamp=1798384579&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1386">
-          <img src="https://ytcards.demolab.com/?id=JoJ4ex8SRWE&title=Sam+Altman+Just+Asked+the+U.S.+to+Cap+AI+-+What+Did+He+See%3F&lang=en&timestamp=1798384579&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1386" alt="Sam Altman Just Asked the U.S. to Cap AI - What Did He See?" title="Sam Altman Just Asked the U.S. to Cap AI - What Did He See?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Yw-A3DE1V0w&title=Cybersecurity+Trends+2027%3A+What%27s+Next+for+AI+%26+Quantum+Security%3F&lang=en&timestamp=1798460464&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1229">
+          <img src="https://ytcards.demolab.com/?id=Yw-A3DE1V0w&title=Cybersecurity+Trends+2027%3A+What%27s+Next+for+AI+%26+Quantum+Security%3F&lang=en&timestamp=1798460464&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1229" alt="Cybersecurity Trends 2027: What's Next for AI & Quantum Security?" title="Cybersecurity Trends 2027: What's Next for AI & Quantum Security?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=UMSb_Ent454" target="_blank">
+      <a href="https://www.youtube.com/watch?v=NHsenko3kR8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UMSb_Ent454&title=Why+AI+Safety+Requires+More+Than+Behavioral+Testing+%7C+Nick+Bostrom&lang=en&timestamp=1798388179&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1641">
-          <img src="https://ytcards.demolab.com/?id=UMSb_Ent454&title=Why+AI+Safety+Requires+More+Than+Behavioral+Testing+%7C+Nick+Bostrom&lang=en&timestamp=1798388179&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1641" alt="Why AI Safety Requires More Than Behavioral Testing | Nick Bostrom" title="Why AI Safety Requires More Than Behavioral Testing | Nick Bostrom">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NHsenko3kR8&title=19+AI+Hacks+That+Make+Your+ADHD+an+Advantage+in+2027&lang=en&timestamp=1798478464&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1752">
+          <img src="https://ytcards.demolab.com/?id=NHsenko3kR8&title=19+AI+Hacks+That+Make+Your+ADHD+an+Advantage+in+2027&lang=en&timestamp=1798478464&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1752" alt="19 AI Hacks That Make Your ADHD an Advantage in 2027" title="19 AI Hacks That Make Your ADHD an Advantage in 2027">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=XRKvYDtPIO0" target="_blank">
+      <a href="https://www.youtube.com/watch?v=qYXh93wBDEQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=XRKvYDtPIO0&title=The+Best+Way+to+Run+Local+AI&lang=en&timestamp=1798362979&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=717">
-          <img src="https://ytcards.demolab.com/?id=XRKvYDtPIO0&title=The+Best+Way+to+Run+Local+AI&lang=en&timestamp=1798362979&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=717" alt="The Best Way to Run Local AI" title="The Best Way to Run Local AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=qYXh93wBDEQ&title=Do+You+Have+What+It+Takes+To+Become+A+Polymath%3F&lang=en&timestamp=1798471264&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=988">
+          <img src="https://ytcards.demolab.com/?id=qYXh93wBDEQ&title=Do+You+Have+What+It+Takes+To+Become+A+Polymath%3F&lang=en&timestamp=1798471264&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=988" alt="Do You Have What It Takes To Become A Polymath?" title="Do You Have What It Takes To Become A Polymath?">
         </picture>
       </a>
     </td>
