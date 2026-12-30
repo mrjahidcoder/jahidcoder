@@ -172,56 +172,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=2sw2yBCiCWA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=yUDw7Og3DRU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2sw2yBCiCWA&title=AI+DOOMSDAY%3A+Nobel+prize+winner+details+what+he%27s+WORRIED+ABOUT&lang=en&timestamp=1798514464&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=564">
-          <img src="https://ytcards.demolab.com/?id=2sw2yBCiCWA&title=AI+DOOMSDAY%3A+Nobel+prize+winner+details+what+he%27s+WORRIED+ABOUT&lang=en&timestamp=1798514464&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=564" alt="AI DOOMSDAY: Nobel prize winner details what he's WORRIED ABOUT" title="AI DOOMSDAY: Nobel prize winner details what he's WORRIED ABOUT">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=yUDw7Og3DRU&title=The+AI+Productivity+Scam&lang=en&timestamp=1798558103&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=652">
+          <img src="https://ytcards.demolab.com/?id=yUDw7Og3DRU&title=The+AI+Productivity+Scam&lang=en&timestamp=1798558103&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=652" alt="The AI Productivity Scam" title="The AI Productivity Scam">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=q3MnMQ8ttLY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=19R6AWatdSI" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=q3MnMQ8ttLY&title=AI+was+HARD+Until+I+Learned+these+Fundamentals+%7C+AI+System+Design+Course+%231&lang=en&timestamp=1798478464&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1807">
-          <img src="https://ytcards.demolab.com/?id=q3MnMQ8ttLY&title=AI+was+HARD+Until+I+Learned+these+Fundamentals+%7C+AI+System+Design+Course+%231&lang=en&timestamp=1798478464&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1807" alt="AI was HARD Until I Learned these Fundamentals | AI System Design Course #1" title="AI was HARD Until I Learned these Fundamentals | AI System Design Course #1">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=19R6AWatdSI&title=US+AI+industry+faces+lawsuits+and+growing+calls+for+regulation&lang=en&timestamp=1798579703&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=155">
+          <img src="https://ytcards.demolab.com/?id=19R6AWatdSI&title=US+AI+industry+faces+lawsuits+and+growing+calls+for+regulation&lang=en&timestamp=1798579703&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=155" alt="US AI industry faces lawsuits and growing calls for regulation" title="US AI industry faces lawsuits and growing calls for regulation">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=aC2qcJDXvww" target="_blank">
+      <a href="https://www.youtube.com/watch?v=sD68RE2Bwl4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=aC2qcJDXvww&title=The+DEATH+of+Operating+Systems+Has+Begun%21&lang=en&timestamp=1798522264&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=685">
-          <img src="https://ytcards.demolab.com/?id=aC2qcJDXvww&title=The+DEATH+of+Operating+Systems+Has+Begun%21&lang=en&timestamp=1798522264&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=685" alt="The DEATH of Operating Systems Has Begun!" title="The DEATH of Operating Systems Has Begun!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=sD68RE2Bwl4&title=%E2%80%9C2027+COULD+BE+A+YEAR+IN+WHICH+AI+TRIES+TO+TAKE+OVER%21%E2%80%9D+%E2%80%93+Godfather+of+AI+Warns&lang=en&timestamp=1798568903&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=673">
+          <img src="https://ytcards.demolab.com/?id=sD68RE2Bwl4&title=%E2%80%9C2027+COULD+BE+A+YEAR+IN+WHICH+AI+TRIES+TO+TAKE+OVER%21%E2%80%9D+%E2%80%93+Godfather+of+AI+Warns&lang=en&timestamp=1798568903&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=673" alt="“2027 COULD BE A YEAR IN WHICH AI TRIES TO TAKE OVER!” – Godfather of AI Warns" title="“2027 COULD BE A YEAR IN WHICH AI TRIES TO TAKE OVER!” – Godfather of AI Warns">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Yw-A3DE1V0w" target="_blank">
+      <a href="https://www.youtube.com/watch?v=tAv2J3_aWiE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Yw-A3DE1V0w&title=Cybersecurity+Trends+2027%3A+What%27s+Next+for+AI+%26+Quantum+Security%3F&lang=en&timestamp=1798460464&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1229">
-          <img src="https://ytcards.demolab.com/?id=Yw-A3DE1V0w&title=Cybersecurity+Trends+2027%3A+What%27s+Next+for+AI+%26+Quantum+Security%3F&lang=en&timestamp=1798460464&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1229" alt="Cybersecurity Trends 2027: What's Next for AI & Quantum Security?" title="Cybersecurity Trends 2027: What's Next for AI & Quantum Security?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=tAv2J3_aWiE&title=PHILIPPINES+2027%3A+AI+IS+COMING%21+How+Artificial+Intelligence+Could+CHANGE+EVERYTHING+%F0%9F%87%B5%F0%9F%87%AD%F0%9F%A4%96&lang=en&timestamp=1798558103&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=853">
+          <img src="https://ytcards.demolab.com/?id=tAv2J3_aWiE&title=PHILIPPINES+2027%3A+AI+IS+COMING%21+How+Artificial+Intelligence+Could+CHANGE+EVERYTHING+%F0%9F%87%B5%F0%9F%87%AD%F0%9F%A4%96&lang=en&timestamp=1798558103&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=853" alt="PHILIPPINES 2027: AI IS COMING! How Artificial Intelligence Could CHANGE EVERYTHING 🇵🇭🤖" title="PHILIPPINES 2027: AI IS COMING! How Artificial Intelligence Could CHANGE EVERYTHING 🇵🇭🤖">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=NHsenko3kR8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=m_gk3_2IJYU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NHsenko3kR8&title=19+AI+Hacks+That+Make+Your+ADHD+an+Advantage+in+2027&lang=en&timestamp=1798478464&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1752">
-          <img src="https://ytcards.demolab.com/?id=NHsenko3kR8&title=19+AI+Hacks+That+Make+Your+ADHD+an+Advantage+in+2027&lang=en&timestamp=1798478464&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1752" alt="19 AI Hacks That Make Your ADHD an Advantage in 2027" title="19 AI Hacks That Make Your ADHD an Advantage in 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=m_gk3_2IJYU&title=Launching+Our+Ai+Robot+Before+Elon&lang=en&timestamp=1798579703&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=156">
+          <img src="https://ytcards.demolab.com/?id=m_gk3_2IJYU&title=Launching+Our+Ai+Robot+Before+Elon&lang=en&timestamp=1798579703&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=156" alt="Launching Our Ai Robot Before Elon" title="Launching Our Ai Robot Before Elon">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=qYXh93wBDEQ" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Z3rvGt5TVTM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=qYXh93wBDEQ&title=Do+You+Have+What+It+Takes+To+Become+A+Polymath%3F&lang=en&timestamp=1798471264&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=988">
-          <img src="https://ytcards.demolab.com/?id=qYXh93wBDEQ&title=Do+You+Have+What+It+Takes+To+Become+A+Polymath%3F&lang=en&timestamp=1798471264&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=988" alt="Do You Have What It Takes To Become A Polymath?" title="Do You Have What It Takes To Become A Polymath?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Z3rvGt5TVTM&title=AI+APIs+vs.+Self+Hosted+AI%3A+Which+Should+You+Use%3F&lang=en&timestamp=1798547303&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=275">
+          <img src="https://ytcards.demolab.com/?id=Z3rvGt5TVTM&title=AI+APIs+vs.+Self+Hosted+AI%3A+Which+Should+You+Use%3F&lang=en&timestamp=1798547303&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=275" alt="AI APIs vs. Self Hosted AI: Which Should You Use?" title="AI APIs vs. Self Hosted AI: Which Should You Use?">
         </picture>
       </a>
     </td>
