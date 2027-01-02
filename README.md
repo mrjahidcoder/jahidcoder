@@ -175,56 +175,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=QUca-q2Y8TA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=pafyKgNVj5w" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=QUca-q2Y8TA&title=How+artificial+intelligence+evolved%3A+The+Year+2026&lang=en&timestamp=1798743054&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=347">
-          <img src="https://ytcards.demolab.com/?id=QUca-q2Y8TA&title=How+artificial+intelligence+evolved%3A+The+Year+2026&lang=en&timestamp=1798743054&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=347" alt="How artificial intelligence evolved: The Year 2026" title="How artificial intelligence evolved: The Year 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=pafyKgNVj5w&title=Microsoft%E2%80%99s+AI+Boss+Makes+15+TERRIFYING+Predictions+for+2027&lang=en&timestamp=1798813059&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=790">
+          <img src="https://ytcards.demolab.com/?id=pafyKgNVj5w&title=Microsoft%E2%80%99s+AI+Boss+Makes+15+TERRIFYING+Predictions+for+2027&lang=en&timestamp=1798813059&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=790" alt="Microsoft’s AI Boss Makes 15 TERRIFYING Predictions for 2027" title="Microsoft’s AI Boss Makes 15 TERRIFYING Predictions for 2027">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=HmZEEQolseM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=qIaN_5XeLzE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HmZEEQolseM&title=The+Lil+Baby+AI+Allegations&lang=en&timestamp=1798735854&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=818">
-          <img src="https://ytcards.demolab.com/?id=HmZEEQolseM&title=The+Lil+Baby+AI+Allegations&lang=en&timestamp=1798735854&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=818" alt="The Lil Baby AI Allegations" title="The Lil Baby AI Allegations">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=qIaN_5XeLzE&title=Big+Technology%27s+2027+Predictions%3A+Cyberattacks%2C+Anthropic+Backlash%2C+End+of+the+Interface%3F&lang=en&timestamp=1798827459&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1712">
+          <img src="https://ytcards.demolab.com/?id=qIaN_5XeLzE&title=Big+Technology%27s+2027+Predictions%3A+Cyberattacks%2C+Anthropic+Backlash%2C+End+of+the+Interface%3F&lang=en&timestamp=1798827459&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1712" alt="Big Technology's 2027 Predictions: Cyberattacks, Anthropic Backlash, End of the Interface?" title="Big Technology's 2027 Predictions: Cyberattacks, Anthropic Backlash, End of the Interface?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=BAMPug_mfqs" target="_blank">
+      <a href="https://www.youtube.com/watch?v=2xu4xjJkHSc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=BAMPug_mfqs&title=5+AI+Tools+You+NEED+to+Know+Before+2027%21+%28AI+Agents%2C+Video+%26+More%29&lang=en&timestamp=1798757454&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=406">
-          <img src="https://ytcards.demolab.com/?id=BAMPug_mfqs&title=5+AI+Tools+You+NEED+to+Know+Before+2027%21+%28AI+Agents%2C+Video+%26+More%29&lang=en&timestamp=1798757454&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=406" alt="5 AI Tools You NEED to Know Before 2027! (AI Agents, Video & More)" title="5 AI Tools You NEED to Know Before 2027! (AI Agents, Video & More)">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2xu4xjJkHSc&title=New+laws+going+into+place+across+the+country+%7C+What+to+know&lang=en&timestamp=1798849059&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=205">
+          <img src="https://ytcards.demolab.com/?id=2xu4xjJkHSc&title=New+laws+going+into+place+across+the+country+%7C+What+to+know&lang=en&timestamp=1798849059&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=205" alt="New laws going into place across the country | What to know" title="New laws going into place across the country | What to know">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=cgK3nlvlBD8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=6M6NGnJP1WA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=cgK3nlvlBD8&title=IS+ARTIFICIAL+INTELLIGENCE+REALLY+GOING+TO+KILL+US+ALL%3F+%23artificialintelligence++%23ai+%23terminator&lang=en&timestamp=1798779054&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1266">
-          <img src="https://ytcards.demolab.com/?id=cgK3nlvlBD8&title=IS+ARTIFICIAL+INTELLIGENCE+REALLY+GOING+TO+KILL+US+ALL%3F+%23artificialintelligence++%23ai+%23terminator&lang=en&timestamp=1798779054&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1266" alt="IS ARTIFICIAL INTELLIGENCE REALLY GOING TO KILL US ALL? #artificialintelligence  #ai #terminator" title="IS ARTIFICIAL INTELLIGENCE REALLY GOING TO KILL US ALL? #artificialintelligence  #ai #terminator">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6M6NGnJP1WA&title=Inside+AI%27s+black+box%3A+The+year+in+interpretability&lang=en&timestamp=1798798659&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2703">
+          <img src="https://ytcards.demolab.com/?id=6M6NGnJP1WA&title=Inside+AI%27s+black+box%3A+The+year+in+interpretability&lang=en&timestamp=1798798659&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2703" alt="Inside AI's black box: The year in interpretability" title="Inside AI's black box: The year in interpretability">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=PBqNFjM4F3s" target="_blank">
+      <a href="https://www.youtube.com/watch?v=cAcDNfKZfXQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=PBqNFjM4F3s&title=How+To+Actually+Make+Life-Changing+Money+With+AI+in+2027&lang=en&timestamp=1798696254&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7187">
-          <img src="https://ytcards.demolab.com/?id=PBqNFjM4F3s&title=How+To+Actually+Make+Life-Changing+Money+With+AI+in+2027&lang=en&timestamp=1798696254&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7187" alt="How To Actually Make Life-Changing Money With AI in 2027" title="How To Actually Make Life-Changing Money With AI in 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=cAcDNfKZfXQ&title=Elon+Musk%27s+Weirdest+AI+Move+Yet+Is+Starting+to+Look+300+IQ&lang=en&timestamp=1798816659&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1252">
+          <img src="https://ytcards.demolab.com/?id=cAcDNfKZfXQ&title=Elon+Musk%27s+Weirdest+AI+Move+Yet+Is+Starting+to+Look+300+IQ&lang=en&timestamp=1798816659&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1252" alt="Elon Musk's Weirdest AI Move Yet Is Starting to Look 300 IQ" title="Elon Musk's Weirdest AI Move Yet Is Starting to Look 300 IQ">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=3gbF5YqYdFk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=4xfJFbH7uwU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=3gbF5YqYdFk&title=What%E2%80%99s+next+for+the+global+economy+in+2027%3F+%7C+Counting+the+Cost&lang=en&timestamp=1798739454&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1561">
-          <img src="https://ytcards.demolab.com/?id=3gbF5YqYdFk&title=What%E2%80%99s+next+for+the+global+economy+in+2027%3F+%7C+Counting+the+Cost&lang=en&timestamp=1798739454&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1561" alt="What’s next for the global economy in 2027? | Counting the Cost" title="What’s next for the global economy in 2027? | Counting the Cost">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=4xfJFbH7uwU&title=Gary+Marcus+Says+AI+Still+Can%27t+Reliably+Follow+Instructions&lang=en&timestamp=1798820259&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=727">
+          <img src="https://ytcards.demolab.com/?id=4xfJFbH7uwU&title=Gary+Marcus+Says+AI+Still+Can%27t+Reliably+Follow+Instructions&lang=en&timestamp=1798820259&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=727" alt="Gary Marcus Says AI Still Can't Reliably Follow Instructions" title="Gary Marcus Says AI Still Can't Reliably Follow Instructions">
         </picture>
       </a>
     </td>
